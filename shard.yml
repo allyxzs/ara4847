@@ -1,0 +1,10 @@
+name: ara4847
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Thrift & Vintage Hunting Chronicler — thrift & vintage hunting chronicler with timeline, milestones, notes and retrospective (ARA 4847, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4847:
+    main: src/main.cr
