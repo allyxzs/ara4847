@@ -1,0 +1,33 @@
+{
+ "n": 4847,
+ "name": "Thrift & Vintage Hunting Chronicler",
+ "function": "thrift & vintage hunting chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#fdffb6",
+ "layout": "vitrine",
+ "port": 48470,
+ "defaults": [
+  42.0,
+  10.5,
+  3.0,
+  10.0
+ ],
+ "result": [
+  31.5,
+  3.15,
+  40.5,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (thrift finds)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"50\" cy=\"50\" r=\"26\" fill=\"none\" stroke=\"#fdffb6\" stroke-width=\"6\"/><path d=\"M68 68 L94 94\" stroke=\"#fdffb6\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M38 50 h24 M50 38 v24\" stroke=\"#fdffb6\" stroke-width=\"4\"/></svg>"
+}
